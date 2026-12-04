@@ -21,6 +21,19 @@ This project uses past e-commerce transactions to estimate customer lifetime val
 - `dashboard` — dashboard app.
 - `tests` — checks for the project code.
 
+- 
+---
+
+## Team Contributions
+
+### Krishna – Documentation & Backend Project Understanding
+
+- Documented the backend project structure.
+- Added information about the FastAPI backend.
+- Documented the API health-check endpoint.
+- Updated project contribution details in README.
+
+
 ## Install dependencies
 
 ```text
