@@ -20,7 +20,7 @@ PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
 
 def load_data(file_path, encoding="utf-8"):
 
-    df = pd.read_csv(file_path, encoding=encoding)
+    df = pd.read_csv(file_path, encoding="cp1252")
 
     print(f"\nFile: {file_path.name}")
     print("Original shape:", df.shape)
@@ -229,23 +229,9 @@ def main():
 
     save_data(
         retail_ii,
-        "online_retail_II_cleaned.csv"
-    )
-
-    # Dataset 2: Online Retail
-    retail = load_data(
-        RAW_DIR / "data.csv",
-        encoding="cp1252"
-    )
-
-    retail = standardize_columns(retail)
-
-    retail = preprocess_data(retail)
-
-    save_data(
-        retail,
         "data_cleaned.csv"
     )
+
 
     print("\nPreprocessing completed successfully!")
 
