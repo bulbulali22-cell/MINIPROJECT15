@@ -33,6 +33,19 @@ This project uses past e-commerce transactions to estimate customer lifetime val
 - Documented the API health-check endpoint.
 - Updated project contribution details in README.
 
+- Shivangi contribution
+- Documented the backend project structure.
+- How API request and response work
+- How the trained model is loaded
+- How prediction logic works
+
+- Bulbul contribution
+- Trained the machine learning model
+
+- Teeya Contribution
+- dashboard
+- frontened
+
 
 ## Install dependencies
 
